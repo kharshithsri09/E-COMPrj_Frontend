@@ -11,7 +11,7 @@ function AdminProducts() {
     try {
 
       const res = await axios.get(
-        "https://ecomflask.duckdns.org/api/admin/items",
+        "https://harshith-ecomprj.duckdns.org/api/admin/items",
         {
           withCredentials: true
         }
@@ -29,7 +29,7 @@ function AdminProducts() {
     try {
 
       const res = await axios.delete(
-        `https://ecomflask.duckdns.org/api/admin/delete-item/${id}`,
+        `https://harshith-ecomprj.duckdns.org/api/admin/delete-item/${id}`,
         {
           withCredentials: true
         }
@@ -56,7 +56,7 @@ function AdminProducts() {
       <style>{`
         .products-page{
           min-height: 100vh;
-          background: #f1f5f9;
+          background: #f5f5f5;
           padding: 40px 20px;
         }
 
@@ -64,7 +64,7 @@ function AdminProducts() {
           text-align: center;
           font-size: 42px;
           font-weight: bold;
-          color: #0f172a;
+          color: #202124;
           margin-bottom: 40px;
         }
 
@@ -79,6 +79,7 @@ function AdminProducts() {
 
         .product-card:hover{
           transform: translateY(-8px);
+          box-shadow: 0 8px 24px rgba(150, 191, 72, 0.2);
         }
 
         .product-img{
@@ -94,16 +95,16 @@ function AdminProducts() {
         .product-title{
           font-size: 24px;
           font-weight: bold;
-          color: #0f172a;
+          color: #202124;
         }
 
         .product-desc{
-          color: #64748b;
+          color: #5f6368;
           margin: 15px 0;
         }
 
         .product-price{
-          color: #38bdf8;
+          color: #96bf48;
           font-size: 24px;
           font-weight: bold;
         }
@@ -119,15 +120,15 @@ function AdminProducts() {
         }
 
         .view-btn{
-          background: #0ea5e9;
+          background: #00b896;
         }
 
         .edit-btn{
-          background: #22c55e;
+          background: #96bf48;
         }
 
         .delete-btn{
-          background: #ef4444;
+          background: #ff6b6b;
         }
 
         .btn-custom:hover{

@@ -72,7 +72,7 @@ function AddProduct() {
       data.append("file", file);
 
       const res = await axios.post(
-        "https://ecomflask.duckdns.org/api/admin/add-item",
+        "https://harshith-ecomprj.duckdns.org/api/admin/add-item",
         data,
         {
           withCredentials: true,
@@ -120,7 +120,7 @@ function AddProduct() {
       <style>{`
         .add-page{
           min-height: 100vh;
-          background: #f1f5f9;
+          background: #f5f5f5;
           display: flex;
           justify-content: center;
           align-items: center;
@@ -140,13 +140,13 @@ function AddProduct() {
           text-align: center;
           font-size: 38px;
           font-weight: bold;
-          color: #0f172a;
+          color: #202124;
           margin-bottom: 35px;
         }
 
         .form-label{
           font-weight: 600;
-          color: #334155;
+          color: #3f4246;
         }
 
         .form-control{
@@ -156,7 +156,7 @@ function AddProduct() {
 
         .submit-btn{
           width: 100%;
-          background: #0f172a;
+          background: #96bf48;
           color: white;
           border: none;
           padding: 14px;
@@ -167,7 +167,7 @@ function AddProduct() {
         }
 
         .submit-btn:hover{
-          background: #38bdf8;
+          background: #7fa837;
         }
 
         .custom-toast{

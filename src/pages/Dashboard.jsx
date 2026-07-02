@@ -19,7 +19,7 @@ const admin = JSON.parse(
       <style>{`
         .dashboard-container{
           min-height:100vh;
-          background:#f1f5f9;
+          background:#f5f5f5;
           display:flex;
           justify-content:center;
           align-items:center;
@@ -36,29 +36,33 @@ const admin = JSON.parse(
         }
 
         .dashboard-title{
-          color:#0f172a;
+          color:#202124;
           font-size:38px;
           font-weight:bold;
         }
 
         .welcome-text{
-          color:#38bdf8;
+          color:#96bf48;
           font-weight:600;
           margin-top:20px;
         }
 
         .user-info{
-          color:#475569;
+          color:#5f6368;
           font-size:18px;
         }
 
         .dashboard-btn{
-          background:#0f172a;
+          background:#96bf48;
           color:white;
           border:none;
           padding:12px 25px;
           border-radius:10px;
           font-size:17px;
+        }
+
+        .dashboard-btn:hover{
+          background:#7fa837;
         }
 
         @media(max-width:768px){
@@ -76,7 +80,7 @@ const admin = JSON.parse(
         <div className="dashboard-card">
 
           <h1 className="dashboard-title">
-            User Dashboard
+            Admin Dashboard
           </h1>
 
 

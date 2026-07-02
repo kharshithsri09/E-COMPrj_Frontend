@@ -45,7 +45,7 @@ function EditProduct() {
     try {
 
       const res = await axios.get(
-        `https://ecomflask.duckdns.org/api/admin/item/${id}`,
+        `https://harshith-ecomprj.duckdns.org/api/admin/item/${id}`,
         {
           withCredentials: true
         }
@@ -105,7 +105,7 @@ function EditProduct() {
       }
 
       const res = await axios.put(
-        `https://ecomflask.duckdns.org/api/admin/update-item/${id}`,
+        `https://harshith-ecomprj.duckdns.org/api/admin/update-item/${id}`,
         data,
         {
           withCredentials: true
@@ -140,7 +140,7 @@ function EditProduct() {
       <style>{`
         .edit-page{
           min-height: 100vh;
-          background: #f1f5f9;
+          background: #f5f5f5;
           padding: 50px 20px;
           display: flex;
           justify-content: center;
@@ -160,12 +160,12 @@ function EditProduct() {
           text-align: center;
           font-size: 38px;
           font-weight: bold;
-          color: #0f172a;
+          color: #202124;
           margin-bottom: 35px;
         }
 
         .form-label{
-          color: #334155;
+          color: #3f4246;
           font-weight: 600;
         }
 
@@ -176,7 +176,7 @@ function EditProduct() {
 
         .update-btn{
           width: 100%;
-          background: #0f172a;
+          background: #96bf48;
           color: white;
           border: none;
           padding: 14px;
@@ -187,7 +187,7 @@ function EditProduct() {
         }
 
         .update-btn:hover{
-          background: #38bdf8;
+          background: #7fa837;
         }
 
         .custom-toast{

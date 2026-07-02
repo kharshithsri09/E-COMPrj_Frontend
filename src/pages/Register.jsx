@@ -29,8 +29,8 @@ function Register() {
   });
   const url =
     role === "admin"
-      ? "https://ecomflask.duckdns.org/api/admin/register"
-      : "https://ecomflask.duckdns.org/api/user/register";
+      ? "https://harshith-ecomprj.duckdns.org/api/admin/register"
+      : "https://harshith-ecomprj.duckdns.org/api/user/register";
 
   const payload =
     role === "admin"
@@ -83,8 +83,8 @@ function Register() {
   try {
     const url =
       role === "admin"
-        ? "https://ecomflask.duckdns.org/api/admin/register"
-        : "https://ecomflask.duckdns.org/api/user/register";
+        ? "https://harshith-ecomprj.duckdns.org/api/admin/register"
+        : "https://harshith-ecomprj.duckdns.org/api/user/register";
 
     const payload =
       role === "admin"
@@ -141,7 +141,7 @@ function Register() {
       <style>{`
         .register-page{
           min-height: 100vh;
-          background: #f1f5f9;
+          background: #f5f5f5;
           display: flex;
           justify-content: center;
           align-items: center;
@@ -161,13 +161,13 @@ function Register() {
           text-align: center;
           font-size: 38px;
           font-weight: bold;
-          color: #0f172a;
+          color: #202124;
           margin-bottom: 35px;
         }
 
         .form-label{
           font-weight: 600;
-          color: #334155;
+          color: #3f4246;
         }
 
         .form-control{
@@ -176,12 +176,12 @@ function Register() {
         }
 
         .form-check-label{
-          color: #475569;
+          color: #5f6368;
         }
 
         .register-btn{
           width: 100%;
-          background: #0f172a;
+          background: #96bf48;
           color: white;
           border: none;
           padding: 14px;
@@ -192,7 +192,7 @@ function Register() {
         }
 
         .register-btn:hover{
-          background: #38bdf8;
+          background: #7fa837;
         }
 
         .custom-toast{

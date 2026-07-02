@@ -15,7 +15,7 @@ function OrderDetails() {
   async function fetchOrder() {
     try {
       const res = await axios.get(
-        `https://ecomflask.duckdns.org/api/orders/${orderid}`,
+        `https://harshith-ecomprj.duckdns.org/api/orders/${orderid}`,
         {
           withCredentials: true
         }
@@ -36,6 +36,7 @@ function OrderDetails() {
         border:none;
         border-radius:15px;
         box-shadow:0 4px 12px rgba(0,0,0,0.08);
+        background:#f5f5f5;
       }
 
       .product-card{
@@ -49,6 +50,7 @@ function OrderDetails() {
 
       .product-card:hover{
         transform:translateY(-5px);
+        box-shadow:0 8px 20px rgba(150,191,72,0.2);
       }
 
       .product-img{
@@ -63,6 +65,7 @@ function OrderDetails() {
         overflow:hidden;
         text-overflow:ellipsis;
         white-space:nowrap;
+        color:#202124;
       }
 
       @media(max-width:768px){

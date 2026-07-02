@@ -18,17 +18,17 @@ function Home() {
 
         .about-section {
           padding: 80px 20px;
-          background: #f8fafc;
+          background: #f5f5f5;
         }
 
         .about-title {
           font-size: 42px;
           font-weight: bold;
-          color: #0f172a;
+          color: #202124;
         }
 
         .about-text {
-          color: #475569;
+          color: #5f6368;
           font-size: 18px;
           line-height: 1.8;
         }
@@ -42,22 +42,23 @@ function Home() {
 
         .feature-card:hover {
           transform: translateY(-8px);
+          box-shadow: 0 6px 20px rgba(150, 191, 72, 0.15);
         }
 
         .footer {
-          background: #0f172a;
+          background: #202124;
           color: white;
           padding: 50px 20px;
         }
 
         .footer h5 {
-          color: #38bdf8;
+          color: #96bf48;
           margin-bottom: 20px;
         }
 
         .footer p,
         .footer li {
-          color: #cbd5e1;
+          color: #dadce0;
         }
 
         .footer ul {
@@ -71,10 +72,10 @@ function Home() {
 
         .copyright {
           text-align: center;
-          border-top: 1px solid #334155;
+          border-top: 1px solid #3f4246;
           margin-top: 30px;
           padding-top: 20px;
-          color: #94a3b8;
+          color: #9aa0a6;
         }
 
         @media(max-width:768px){
@@ -124,20 +125,20 @@ function Home() {
 
           <div className="carousel-item active">
             <img
-              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+              src="https://static.vecteezy.com/system/resources/thumbnails/031/691/573/small_2x/e-commerce-shopping-cart-with-multiple-products-a-sunlit-abstract-background-e-commerce-concept-ai-generative-free-photo.jpg"
               className="d-block w-100 hero-img"
               alt="shopping"
             />
 
             <div className="carousel-caption d-none d-md-block">
-              <h1>Welcome To ShopEase</h1>
+              <h1>Welcome To Shopify</h1>
               <p>Your favorite online shopping destination</p>
             </div>
           </div>
 
           <div className="carousel-item">
             <img
-              src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f"
+              src="https://3dlook.ai/wp-content/uploads/2023/03/fashion-ecommerce-in-2023_-the-retailers-handbook-_v1-1.jpg"
               className="d-block w-100 hero-img"
               alt="fashion"
             />
@@ -150,7 +151,7 @@ function Home() {
 
           <div className="carousel-item">
             <img
-              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+              src="https://5.imimg.com/data5/SELLER/Default/2021/4/CL/LC/NB/29238126/gadget-collage.jpeg"
               className="d-block w-100 hero-img"
               alt="electronics"
             />
@@ -190,17 +191,17 @@ function Home() {
 
             <div className="col-lg-6 mb-4">
               <img
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+                src="https://smartfocusdigital.com/wp-content/uploads/2024/01/Shopify-E-Commerce-Trends.jpg"
                 className="img-fluid rounded"
                 alt="about"
               />
             </div>
 
             <div className="col-lg-6">
-              <h1 className="about-title">About ShopEase</h1>
+              <h1 className="about-title">About Shopify</h1>
 
               <p className="about-text">
-                ShopEase is a modern eCommerce platform designed to make
+                Shopify is a modern eCommerce platform designed to make
                 online shopping fast, secure, and enjoyable. We provide
                 high-quality products, best prices, and excellent customer
                 service.
@@ -250,7 +251,7 @@ function Home() {
           <div className="row">
 
             <div className="col-md-4 mb-4">
-              <h5>ShopEase</h5>
+              <h5>Shopify</h5>
               <p>
                 Best online shopping platform for fashion, electronics,
                 accessories, and more.
@@ -279,7 +280,7 @@ function Home() {
           </div>
 
           <div className="copyright">
-            © 2026 ShopEase. All Rights Reserved Codegnan Team.
+            © 2026 Shopify. All Rights Reserved.
           </div>
         </div>
       </footer>

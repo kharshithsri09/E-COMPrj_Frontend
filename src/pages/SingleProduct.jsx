@@ -12,7 +12,7 @@ function SingleProduct() {
     try {
 
       const res = await axios.get(
-        `https://ecomflask.duckdns.org/api/admin/item/${id}`,
+        `https://harshith-ecomprj.duckdns.org/api/admin/item/${id}`,
         {
           withCredentials: true
         }
@@ -44,7 +44,7 @@ console.log(res.data.product)
       <style>{`
         .single-product-page{
           min-height: 100vh;
-          background: #f1f5f9;
+          background: #f5f5f5;
           padding: 50px 20px;
         }
 
@@ -68,26 +68,26 @@ console.log(res.data.product)
         .product-title{
           font-size: 42px;
           font-weight: bold;
-          color: #0f172a;
+          color: #202124;
         }
 
         .product-desc{
-          color: #64748b;
+          color: #5f6368;
           font-size: 18px;
           margin-top: 20px;
           line-height: 1.8;
         }
 
         .product-about{
-          background: #e2e8f0;
+          background: #e8e8e8;
           padding: 20px;
           border-radius: 12px;
           margin-top: 25px;
-          color: #334155;
+          color: #3f4246;
         }
 
         .product-price{
-          color: #38bdf8;
+          color: #00b896;
           font-size: 36px;
           font-weight: bold;
           margin-top: 25px;
@@ -96,11 +96,11 @@ console.log(res.data.product)
         .product-info{
           margin-top: 20px;
           font-size: 18px;
-          color: #475569;
+          color: #5f6368;
         }
 
         .info-badge{
-          background: #0f172a;
+          background: #96bf48;
           color: white;
           padding: 10px 16px;
           border-radius: 8px;
@@ -142,16 +142,20 @@ console.log(res.data.product)
 
               <div className="product-card">
 
+
                 <div className="row g-0">
 
                   {/* IMAGE */}
                   <div className="col-md-6">
-                    <img
-                      src={product.image}
-                      alt={product.itemname}
-                      className="product-image"
-                    />
+                    <a href={`/about-product/${id}`}>
+                      <img
+                        src={product.image}
+                        alt={product.itemname}
+                        className="product-image"
+                      />
+                    </a>
                   </div>
+
 
                   {/* DETAILS */}
                   <div className="col-md-6">

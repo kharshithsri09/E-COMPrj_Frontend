@@ -3,14 +3,14 @@
 /* Navbar.css */
 
 .custom-navbar {
-  background-color: #0f172a;
+  background-color: #202124;
   padding: 14px 20px;
 }
 
 /* LOGO */
 
 .logo-text {
-  color: #38bdf8 !important;
+  color: #96bf48 !important;
   font-size: 26px;
   font-weight: bold;
 }
@@ -18,20 +18,20 @@
 /* NAV LINKS */
 
 .custom-link {
-  color: #f8fafc !important;
+  color: #ffffff !important;
   font-size: 17px;
   margin-right: 15px;
   transition: 0.3s;
 }
 
 .custom-link:hover {
-  color: #38bdf8 !important;
+  color: #96bf48 !important;
 }
 
 /* LOGOUT BUTTON */
 
 .logout-btn {
-  background-color: #ef4444;
+  background-color: #ff6b6b;
   color: white;
   border: none;
   padding: 7px 14px;
@@ -41,7 +41,7 @@
 }
 
 .logout-btn:hover {
-  background-color: #dc2626;
+  background-color: #ff5252;
 }
 
 /* DROPDOWN */
